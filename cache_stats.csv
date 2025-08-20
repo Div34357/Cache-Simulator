@@ -1,0 +1,8 @@
+Metric,L1,L2,Victim,Overall
+Hit Rate,42,3.44828,0,42
+Compulsory Miss %,100,0,0,0
+Conflict Miss %,0,0,0,0
+Capacity Miss %,0,0,0,0
+Prefetch Accuracy,45.4545,0,0,0
+Prefetch Coverage,51.7241,0,0,0
+AMAT,63.96,0,0,0
