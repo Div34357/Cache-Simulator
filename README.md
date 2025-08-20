@@ -160,7 +160,7 @@ python visualize_cache.py
 ### Sample Results Interpretation
 
 #### 1. Cache Size Impact
-From benchmark results, we observe:
+From benchmark results, I observe:
 - **8KB L1**: 38.0% hit rate, 6.5% conflict misses
 - **32KB L1**: 34.0% hit rate, 0% conflict misses
 - **64KB L1**: 40.0% hit rate, optimal for this workload
