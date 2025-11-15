@@ -2,7 +2,7 @@
 
 A C++ cache simulator with logging, visualization, and benchmarking capabilities. Implements a multi-level cache hierarchy with victim cache, prefetcher, and detailed performance analysis.
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### Compilation
 ```bash
@@ -17,7 +17,7 @@ g++ *.cpp -o cache_sim
 ./cache_sim test_trace.txt --visualize        # Generate visualization plots
 ```
 
-## 📊 Features
+##  Features
 
 ### Cache Hierarchy
 - **L1 and L2 caches** with configurable size, associativity, and replacement policies
@@ -39,7 +39,7 @@ g++ *.cpp -o cache_sim
 - **Memory traffic analysis**: Traffic reduction and bandwidth optimization
 - **AMAT calculation**: Average Memory Access Time with realistic latency modeling
 
-## 🎯 Usage Examples
+##  Usage Examples
 
 ### 1. Basic Performance Analysis
 ```bash
@@ -155,7 +155,7 @@ python visualize_cache.py
 ./cache_sim test_trace.txt --victim-size 0
 ```
 
-## 📈 Results Analysis
+##  Results Analysis
 
 ### Sample Results Interpretation
 
@@ -214,7 +214,7 @@ With 4KB L1 + 16-entry victim cache:
 - Processes memory traces and collects comprehensive statistics
 - Supports multiple analysis modes and visualization generation
 
-## 📋 Trace File Format
+##  Trace File Format
 
 Memory trace files should contain one access per line:
 ```
@@ -224,7 +224,7 @@ R 0x1040    # Read from address 0x1040
 W 0x2040    # Write to address 0x2040
 ```
 
-## 🧪 Testing and Validation
+##  Testing and Validation
 
 ### Provided Test Files
 - **`trace.txt`**: Basic test trace with simple patterns
@@ -244,13 +244,13 @@ W 0x2040    # Write to address 0x2040
 
 ### Expected Results
 The simulator has been validated with various workloads and configurations:
-- ✅ Accurate miss classification (compulsory/conflict/capacity)
-- ✅ Proper victim cache integration and effectiveness tracking
-- ✅ Realistic prefetcher behavior with accuracy/coverage metrics
-- ✅ Correct AMAT calculations with multi-level latencies
+-  Accurate miss classification (compulsory/conflict/capacity)
+-  Proper victim cache integration and effectiveness tracking
+-  Realistic prefetcher behavior with accuracy/coverage metrics
+-  Correct AMAT calculations with multi-level latencies
 
 
-## 🚀 Advanced Usage
+##  Advanced Usage
 
 ### Research Workflow
 ```bash
@@ -281,7 +281,7 @@ done
 ./cache_sim workload.txt --victim-size 16   # With large victim cache
 ```
 
-## 📊 Visualization
+##  Visualization
 
 The simulator generates comprehensive visualizations including:
 - **Hit Rate Comparison**: Bar chart comparing L1, L2, Victim, and Overall hit rates
@@ -295,7 +295,7 @@ pip install matplotlib pandas numpy
 python visualize_cache.py
 ```
 
-## 🎯 Use Cases
+##  Use Cases
 
 ### Educational
 - Teaching cache concepts with visual feedback
@@ -312,21 +312,21 @@ python visualize_cache.py
 - Evaluating the effectiveness of cache enhancements
 - Performance analysis and bottleneck identification
 
-## 🔮 Future Enhancements
+##  Future Enhancements
 
 - **L3 cache support** for three-level hierarchies
 - **Multi-core simulation** with cache coherence protocols
 - **GUI interface** for interactive cache design exploration
 - **Workload generation tools** for synthetic trace creation
 
-## 📝 Requirements
+##  Requirements
 
 - **Compiler**: GCC with C++11 support or later
 - **Platform**: Windows, Linux, macOS
 - **Dependencies**: None for core functionality
 - **Optional**: Python 3.x with matplotlib/pandas for visualization
 
-## 🤝 Contributing
+##  Contributing
 
 The simulator is designed to be easily extensible. Key areas for contribution:
 - New replacement policies
